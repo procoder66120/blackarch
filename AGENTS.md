@@ -2,6 +2,8 @@
 
 This repository includes a defensive security skill pack for websites and apps the owner controls.
 
+The Agent SDK assistant lives in `my-assistant-cyber-developer/`. Use that project to create, manage, and guard owned sites and apps.
+
 When the user asks to guard, review, harden, monitor, or respond for a site or app:
 
 1. Read `.cursor/skills/site-guard/SKILL.md` first.
